@@ -1,6 +1,6 @@
 # About
 
-This program will create sky model out of given textures
+This program will create skybox model out of given textures
 
 # Usage
 
