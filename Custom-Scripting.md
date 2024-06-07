@@ -1,3 +1,25 @@
 # About
 
 This will be about CLI and programming with included parser library
+
+# RHAI Scripting
+
+Within `src/modules`, there are some interesting pre-made functionalities that can be scripted with RHAI.
+
+I recommend checking out [source code](https://github.com/khanghugo/gchimp/tree/master/src/modules) to know about the existing functions
+
+Example:
+
+In `my_script.rhai`
+```rust
+let smd = new_smd("./examples/duplicate.smd");
+
+smd.duplicate_triangle("neon_blue", "yesman");
+
+smd.write("./examples/duplicate_out.smd");
+```
+
+In the shell
+```sh
+$ ./gchimp custom_script my_script.rhai
+```
