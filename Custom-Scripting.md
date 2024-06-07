@@ -23,3 +23,13 @@ In the shell
 ```sh
 $ ./gchimp custom_script my_script.rhai
 ```
+
+# Using APIs
+At the moment, you can manipulate [.map](https://github.com/khanghugo/gchimp/tree/master/map), [.smd](https://github.com/khanghugo/gchimp/tree/master/smd), and [.qc](https://github.com/khanghugo/gchimp/tree/master/qc) formats.
+
+Those are the bases of gchimp. 
+
+You can write your own functionality too!
+
+Feel free to check out 
+
