@@ -1,6 +1,6 @@
 # About
 
-This will be about CLI and programming with included parser library
+This will be about programming with included parser library
 
 # RHAI Scripting
 
