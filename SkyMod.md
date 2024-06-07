@@ -12,7 +12,7 @@ Each of the option has its own tooltip worth checking out if you are curious.
 
 Those textures just need to be named correctly (having suffix "bk", "dn", ...)
 
-# Need to know
+# Need-to-knows
 
 Due to my laziness, this part is not multithreaded for the GUI so pressing "Run" would hang the process. It still works. Just need to check the folder to see its working in process.
 
