@@ -4,6 +4,8 @@ This program will tile-and-scale your texture. It can also automagically make yo
 
 # Usage
 
+![textile screenshot](https://github.com/khanghugo/gchimp/blob/master/docs/screenshot_textile_populated.png)
+
 There's tooltips every where. Take a good read.
 
 You can drag-and-drop.
