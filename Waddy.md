@@ -4,6 +4,8 @@ A simple WAD editor like Wally. Supports create new WAD and edit existing WAD.
 
 # Usage
 
+![waddy](https://github.com/khanghugo/gchimp/blob/master/docs/screenshot_waddy_populated.png)
+
 Drag and drop a WAD to open a WAD. Or go to Menu > Open.
 
 To import textures, drag and drop texture files into an opened WAD. Supported formats are png, jpeg, jpg, and bmp.
