@@ -8,7 +8,7 @@ This program will create skybox model out of given textures
 
 Each of the option has its own tooltip worth checking out if you are curious.
 
-### You can drag and drop 6 textures onto the program and it will pick them up. 
+**You can drag and drop 6 textures onto the program and it will pick them up.**
 
 Those textures just need to be named correctly (having suffix "bk", "dn", ...)
 
