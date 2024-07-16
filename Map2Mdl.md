@@ -46,6 +46,8 @@ map2mdl /path/to/your/map.map
 
 ## GUI
 
+![yes](https://github.com/khanghugo/gchimp/blob/master/docs/screenshot_map2mdl.populated.png)
+
 Lots of tooltips, take a good read.
 
 One cool feature is that you can copy Trenchbroom worldbrush into the textbox and you can convert that into a model. The model will be inside the folder where (gchimp's) studiomdl.exe is located.
