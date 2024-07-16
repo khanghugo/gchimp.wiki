@@ -14,7 +14,7 @@ Also this one uses a proper hull clipping algorithm so you can clip tens of thou
 * Generating CLIP brush for the model
 * Moving the models into the game directory as long as you read the documentation
 
-# Prerequisite
+# Prerequisite (for mapping and doing anything inside map editor)
 
 In your gchimp folder, you will find `gchimp.fgd`. You need it to conveniently convert brushes to models.
 
