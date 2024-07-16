@@ -22,7 +22,7 @@ In your gchimp folder, you will find `gchimp.fgd`. You need it to conveniently c
 
 If you don't intend to convert an entire map into a model but only a few selected brushes, you need to mark them with this entity.
 
-But before that, you need to create a new `gchimp_info` point entity and fill in the data there. It helps with not repeating yourself and portability of the map. `gchimp_info` will ask you for location of your `hl.exe` binary and then your `gamedir` directory (which is typically `cstrike` but feel free to use `cstrike_downloads`). It does not matter where the `gchimp_info` is as long as it exists.
+But before that, you need to create a new `gchimp_info` point entity and fill in the data there. It helps with not repeating yourself and portability of the map. `gchimp_info` will ask you for location of your `hl.exe` binary and then your `gamedir` directory (which is typically `cstrike` but feel free to use `cstrike_downloads`). It does not matter where the `gchimp_info` is on the map as long as it exists.
 
 Then, you mark your favorite brushes into `gchimp_map2mdl`. Remember that one brush entity means one model so make sure to create a correct entity.
 
