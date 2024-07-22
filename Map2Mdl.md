@@ -7,7 +7,7 @@ Functionality wise, it should be the same. You convert a map into a studio model
 Also this one uses a proper hull clipping algorithm so you can clip tens of thousands of triangles very fast if you want (map2prop uses 3 planes and I think it will change anytime soon).
 
 # Features
-* Simple select .map file and click convert without anything further setup
+* Simple select .map file and be done without any further setup
 * Convex hull clipping algorithm: You can make a model out of a brush with tens of thousands of planes.
 * CLI and GUI support with map compiling process integration
 * Converting selected brushes rather than the entire map
