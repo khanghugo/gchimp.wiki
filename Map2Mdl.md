@@ -31,7 +31,7 @@ Then, you mark your favorite brushes into `gchimp_map2mdl`. Remember that one br
 ## CLI
 CLI is meant for integrating Map2Mdl into your map compiling process. Map2Mdl step should be right after export step. *Keep in mind that running Map2Mdl would overwrite the map*.
 
-Running CLI equivalent to running in GUI with "marked entity" enabled where only gchimp_map2mdl brush entities are converted.
+Running CLI is equivalent to running in GUI with "marked entity" enabled where only gchimp_map2mdl brush entities are converted.
 
 To invoke Map2Mdl over your map, this is what you have to do.
 
