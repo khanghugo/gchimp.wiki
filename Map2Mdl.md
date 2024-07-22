@@ -2,7 +2,7 @@
 
 This was meant to be the open source version of [map2prop](https://github.com/Erty-Gamedev/GoldSrc-Map2Prop/tree/main) but let just say the other dude beat me to it.
 
-Functionality wise, it should be the same. You convert a map into a studio model and use it in the map. But it isn't that bare bone because I have a lot(?) of features here.
+Functionality wise, it should be the same. You convert a map into a studio model and use it in the map. You can also convert some marked entities in the map as well.
 
 Also this one uses a proper hull clipping algorithm so you can clip tens of thousands of triangles very fast if you want (map2prop uses 3 planes and I think it will change anytime soon).
 
