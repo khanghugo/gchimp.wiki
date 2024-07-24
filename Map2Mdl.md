@@ -13,6 +13,7 @@ Also this one uses a proper hull clipping algorithm so you can clip tens of thou
 * Converting selected brushes rather than the entire map
 * Generating CLIP brush for the model
 * Ignore nodraw textures such as NULL and whatever I may not forget
+* Transparent texture!!!
 * Moving the models into the game directory as long as you read the documentation
 
 # Prerequisite (for mapping and doing anything inside map editor)
