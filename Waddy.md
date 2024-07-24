@@ -14,6 +14,11 @@ To save a WAD, go to Menu > Save.
 
 To delete or export a texture, right click the texture.
 
+## Tricks
+* You can select multiple textures to export or delete.
+* You can open multiple windows of Waddy by simply dropping another WAD file (and close it if it feels too cluttered).
+* Middle click a texture to open it in another viewport.
+
 # Need-to-know(s)
 
 I don't know how to use the egui framework so the RAM usage is at least 4x the WAD file. So a 200MB WAD file would have gchimp use 1GB of RAM.
