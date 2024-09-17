@@ -15,6 +15,7 @@ To save a WAD, go to Menu > Save.
 To delete or export a texture, right click the texture.
 
 ## Tricks
+* You can find texture with CTRL+F
 * You can select multiple textures to export or delete.
 * You can open multiple windows of Waddy by simply dropping another WAD file (and close it if it feels too cluttered).
 * Middle click a texture to open it in another viewport.
