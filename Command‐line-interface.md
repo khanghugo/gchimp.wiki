@@ -10,11 +10,14 @@ map2prop-rs
 
 Available modules:
 custom_script
-texture_scale
+light_scale
 rotate_prop_static
 texture_scale
 s2g
 missing_texture
+illegal_brush
+map2mdl
+split_model
 ```
 
 ```sh
@@ -54,6 +57,20 @@ Eh, just read the help text
 ## missing_texture
 
 Finds missing textures in a map from given WAD(s)
+
+## illegal_brush
+
+Finds brushes with more than 32 faces
+
+## map2mdl
+
+Refer to https://github.com/khanghugo/gchimp/wiki/S2G
+
+## split_model
+
+Takes in a pre-made QC file. That QC file will point to an SMD that has too many vertices. The script will then modify both SMD and QC so that there will be new QC(s) and SMD(s) that you can compile. This is to circumvent the "too many vertices" error.
+
+Can be used in conjunction with BLBH if your model has too many vertices and fails the compiler step.
 
 # Need-to-knows
 
