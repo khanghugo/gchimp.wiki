@@ -64,7 +64,7 @@ Finds brushes with more than 32 faces
 
 ## map2mdl
 
-Refer to https://github.com/khanghugo/gchimp/wiki/S2G
+Refer to https://github.com/khanghugo/gchimp/wiki/Map2Mdl
 
 ## split_model
 
