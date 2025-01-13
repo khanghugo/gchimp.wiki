@@ -18,6 +18,9 @@ missing_texture
 illegal_brush
 map2mdl
 split_model
+loop_wave
+resmake
+smd_compile
 ```
 
 ```sh
