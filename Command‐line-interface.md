@@ -75,6 +75,18 @@ Takes in a pre-made QC file. That QC file will point to an SMD that has too many
 
 Can be used in conjunction with BLBH if your model has too many vertices and fails the compiler step.
 
+## loop_wave
+
+Loops your .wav. This functionality will also re-encode your .wav to 22050 Hz, Mono, and PCM16U.
+
+## resmake
+
+Creates .RES file and then also .ZIP. 
+
+## smd_compile
+
+Compiles a static mesh (.smd) without writing a .qc file.
+
 # Need-to-knows
 
 I don't maintain this part as well as it should be like the graphical part. So some of the times there will be missing features for command-line because I don't have the motivation to add that.
