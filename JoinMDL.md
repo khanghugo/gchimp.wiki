@@ -4,6 +4,14 @@ JoinMDL combines multiple static models into one inside a map editor (yet to sup
 
 If you have ever run into the issue of having too many entities in the map, mainly due to your creatively abundant use of models, this is your solution
 
+Before
+
+![before](https://github.com/khanghugo/gchimp/blob/master/docs/join_model/before.png)
+
+After
+
+![after](https://github.com/khanghugo/gchimp/blob/master/docs/join_model/after.png)
+
 ## Setup
 
 ### Compile process
