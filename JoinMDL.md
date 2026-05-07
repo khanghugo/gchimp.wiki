@@ -49,11 +49,13 @@ At this stage, you should have a lot of models on your map that you want to comb
 
 For any "cluster" of models, create a `gchimp_jmdl` entity nearby. This gchimp entity can be anywhere on the map, frankly, but you must keep in mind that the entity bounding box will extend to include all models and the position of the gchimp entity itself. 
 
-This `gchimp_jmdl` entity will turn to your selected model displaying entity of choice during map compile. It will inherit every given attributes. You also must name the entity `targetname`. You also must give the model output for the combined model resulted by the entity. It will be saved to the gamedir selected in `gchimp_info`.
+This `gchimp_jmdl` entity will turn to your selected model displaying entity of choice during map compile. It will inherit every given attributes. You also must name `gchimp_jmdl` entity with `targetname`. You also must give the model output for the combined model resulted by the entity. It will be saved to the `gamedir` selected in `gchimp_info`.
 
-With gchimp entity all set up, now, you should select model entities you want to merge, add `target` key to the entity, and points to the gchimp entity.
+With gchimp entity all set up, now, you should select model entities you want to merge, add `target` key to the entity, and points to the `gchimp_jmdl` entity.
 
 Compile the map and check intermediate map file to verify.
+
+There is also `trigger_gchimp_jmdl` that you can group all model displaying entities inside that brush to be a model. With that, you don't have to edit individual models.
 
 ### Tips
 
