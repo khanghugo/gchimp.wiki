@@ -60,7 +60,7 @@ There is also `trigger_gchimp_jmdl` that you can group all model displaying enti
 ### Tips
 
 * You can rotate and scale the original model inside map editor and it just works. Add `scale` attribute to original model entity to scale them inside editor and it just works.
-* JoinMDL only works on basic static models. If your model has more than 1 bone, it is very likely that JoinMDL does not work. Your mileage may vary.
+* ~~JoinMDL only works on basic static models. If your model has more than 1 bone, it is very likely that JoinMDL does not work. Your mileage may vary~~. It just works.
 * Original model entities are automatically deleted by JoinMDL, you don't have to do anything not mentioned in the **Usage** section.
 * Since the output of `gchimp_jmdl` is a model entity, you can link the output entity to other entities in the map.
 
