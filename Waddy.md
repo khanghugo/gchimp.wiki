@@ -25,4 +25,4 @@ To delete or export a texture, right click the texture.
 
 # Need-to-know(s)
 
-I don't know how to use the egui framework so the RAM usage is at least 4x the WAD file. So a 200MB WAD file would have gchimp use 1GB of RAM.
+* If input image is a `bmp`, Waddy will import the image as is without any modification.
