@@ -17,10 +17,11 @@ After
 ### Compile process
 JoinMDL is only meant to be invoked as a CLI tool during map compilation process.
 
-Add this tool call step to your map editor
+Add this tool call step to your map editor.
+The step goes **BEFORE** CSG step and **AFTER** export, or ideally copy, step.
 
 ```sh
-/path/to/gchimp join_mdl /path/to/map/
+/path/to/gchimp join_mdl /path/to/map.map
 ```
 
 So, your tool call is 
@@ -32,7 +33,7 @@ So, your tool call is
 and your parameter is
 
 ```sh
-join_mdl /path/to/map
+join_mdl /path/to/map.map
 ```
 
 ### FGD Definitions
